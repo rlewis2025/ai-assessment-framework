@@ -6,7 +6,7 @@
  */
 (function () {
   'use strict';
-  var MEASUREMENT_ID = ''; // Set to G-XXXXXXXXXX after GA4 account creation.
+  var MEASUREMENT_ID = 'G-JVF815Q7HQ'; // GitHub Sites Analytics GA4 web stream.
   var SITE_ID = 'ai-assessment-framework';
   var SITE_NAME = 'AI Assessment Framework';
   if (!/^G-[A-Z0-9]{6,}$/i.test(MEASUREMENT_ID)) return;
