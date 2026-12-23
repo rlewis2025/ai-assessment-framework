@@ -1,0 +1,37 @@
+Check payments and approvals
+
+00:00   ACC  /  Find the project
+Choose ACC in the coach training hub. Open the lab and expand the question above the project ideas.
+
+00:06   ACC  /  Choose the skill
+Which transactions need review? Listen for exception testing.
+
+00:11   ACC  /  Listen first
+The student says, These payments match. I would delete one.
+
+00:16   ACC  /  Change one fact
+Try asking, What would prove these are the same obligation?
+
+00:20   ACC  /  Review the evidence
+Compare invoice numbers and trace both payments before proposing a correction. Ask what evidence is still missing.
+
+00:27   ACC  /  Agree on a next step
+Agree on a review date. Ask for a reconciliation with the invoice and payment references.
+
+00:33   Accountancy Minor  /  Find the project
+Choose Accountancy Minor in the coach training hub. Open Proof of skill projects.
+
+00:38   Accountancy Minor  /  Choose the skill
+Do the event receipts match the budget? Listen for approval controls and documentation.
+
+00:44   Accountancy Minor  /  Listen first
+The student says, I have a receipt. Can I reimburse this expense?
+
+00:49   Accountancy Minor  /  Change one fact
+Try asking, What is missing before payment can go ahead?
+
+00:53   Accountancy Minor  /  Review the evidence
+Separate proof of purchase from authorization. Ask the student to draft a neutral request for the missing approval.
+
+01:00   Accountancy Minor  /  Agree on a next step
+Agree on a review date. Ask for an approval flowchart and a two-sentence request.

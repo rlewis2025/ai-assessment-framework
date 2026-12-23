@@ -1,0 +1,37 @@
+Challenge a model or a control
+
+00:00   MSBA  /  Find the project
+Choose MSBA in the coach training hub. Open the lab and expand the question above the project ideas.
+
+00:07   MSBA  /  Choose the skill
+How should a team allocate limited staff? Listen for model monitoring.
+
+00:12   MSBA  /  Listen first
+The student says, The model reduces average wait time.
+
+00:16   MSBA  /  Change one fact
+Try asking, Which location loses out when demand spikes?
+
+00:21   MSBA  /  Review the evidence
+Compare a simple staffing rule with the model by location. Ask when a manager should override the recommendation.
+
+00:27   MSBA  /  Agree on a next step
+Agree on a review date. Ask for a baseline comparison and an override rule.
+
+00:33   MSA  /  Find the project
+Choose MSA in the coach training hub. Open the lab and expand the question above the project ideas.
+
+00:39   MSA  /  Choose the skill
+Can an invoice bypass approval? Listen for access controls and audit judgment.
+
+00:45   MSA  /  Listen first
+The student says, Our invoices all have approvals. Is the process safe?
+
+00:50   MSA  /  Change one fact
+Try asking, A reviewer can create vendors too. What would you test?
+
+00:55   MSA  /  Review the evidence
+Trace a vendor change to the approval record. Ask for an independent check a small team could actually perform.
+
+01:02   MSA  /  Agree on a next step
+Agree on a review date. Ask for an access log, a process map and a controls memo.

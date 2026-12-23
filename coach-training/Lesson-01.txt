@@ -1,0 +1,19 @@
+Stress-test a finance forecast
+
+00:00   FIN  /  Find the project
+Choose FIN in the coach training hub. Open the lab and expand the question above the project ideas.
+
+00:06   FIN  /  Choose the skill
+Should a company expand? Listen for cash flow stress testing.
+
+00:11   FIN  /  Listen first
+The student says, I forecast higher sales. Can we expand?
+
+00:15   FIN  /  Change one fact
+Try asking, Customers pay 30 days later. Would you still expand?
+
+00:20   FIN  /  Review the evidence
+Trace one sale from revenue to collection. Have the student defend the decision without reading the spreadsheet.
+
+00:27   FIN  /  Agree on a next step
+Agree on a review date. Ask for a linked forecast showing when cash runs short.
